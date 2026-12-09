@@ -1,4 +1,4 @@
-#Point-and-Click Adventure in C++
+### Point-and-Click Adventure in C++
 
 Ένα 2D παιχνίδι εξερεύνησης και επίλυσης γρίφων γραμμένο σε C++
 
