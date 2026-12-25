@@ -1,5 +1,5 @@
 
-#include "graphics.h"
+#include <sgg/graphics.h>
 
 // The custom callback function that the library calls 
 // to check for and set the current application state.
