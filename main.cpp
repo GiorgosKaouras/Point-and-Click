@@ -1,4 +1,3 @@
-
 #include <sgg/graphics.h>
 
 // The custom callback function that the library calls 
