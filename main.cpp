@@ -1,7 +1,7 @@
 #include <sgg/graphics.h>
 
 
-// to check for and set the current application state.
+
 void update(float ms)
 {
     graphics::MouseState mouse;
