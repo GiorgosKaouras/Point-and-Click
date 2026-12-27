@@ -1,7 +1,5 @@
 #include <sgg/graphics.h>
 
-
-
 void update(float ms)
 {
     graphics::MouseState mouse;
